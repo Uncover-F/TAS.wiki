@@ -1,1 +1,3 @@
-Welcome to the TAS wiki!
+# TAS Wiki
+
+#### Before using the TAS Translation API service, please ensure you agree to the [Licence Document](https://github.com/Uncover-F/TAS/wiki/Licence)
